@@ -1,0 +1,14 @@
+{
+  "name": "@ownwe/sdk",
+  "private": true,
+  "type": "module",
+  "version": "0.4.0",
+  "exports": {
+    ".": "./index.mjs",
+    "./collaboration": "./collaboration.mjs",
+    "./local-sync": "./local-sync.mjs"
+  },
+  "dependencies": {
+    "@ownwe/schema": "0.4.0"
+  }
+}

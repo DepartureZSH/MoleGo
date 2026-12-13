@@ -1,0 +1,405 @@
+/* ==========================================================================
+   MoleGo Unified Editorial Design Tokens
+   Themes via <html data-theme="atelier | paper | ink | celadon">
+   Zero external network requests (offline-first CJK editorial font stacks).
+   ========================================================================== */
+
+:root,
+[data-theme='paper'] {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-canvas: #f5f2eb;
+  --bg-rail: #faf8f3;
+  --bg-surface: #fdfcf9;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #ede9df;
+  --bg-hover: #e5e0d4;
+  --bg-glass: rgba(250, 248, 243, 0.86);
+  --bg-scrim: rgba(24, 21, 18, 0.44);
+
+  /* Typography Ink */
+  --ink-primary: #1c1a17;
+  --ink-secondary: #534e46;
+  --ink-muted: #7f786d;
+  --ink-faint: #a7a094;
+  --ink-on-accent: #fffdf9;
+
+  /* Borders & Hairlines */
+  --border-hairline: rgba(28, 26, 23, 0.09);
+  --border-subtle: rgba(28, 26, 23, 0.145);
+  --border-strong: rgba(28, 26, 23, 0.24);
+
+  /* Brand & Semantic Accents */
+  --accent: #c2522d;
+  --accent-hover: #a74221;
+  --accent-soft: rgba(194, 82, 45, 0.1);
+  --accent-border: rgba(194, 82, 45, 0.28);
+
+  --sage: #2e5d4b;
+  --sage-hover: #214839;
+  --sage-soft: rgba(46, 93, 75, 0.1);
+  --sage-border: rgba(46, 93, 75, 0.26);
+
+  --ochre: #9f6a18;
+  --ochre-soft: rgba(159, 106, 24, 0.12);
+  --ochre-border: rgba(159, 106, 24, 0.28);
+
+  --slate: #3a546b;
+  --slate-soft: rgba(58, 84, 107, 0.1);
+
+  --danger: #9b3d28;
+  --danger-soft: rgba(155, 61, 40, 0.1);
+  --danger-border: rgba(155, 61, 40, 0.28);
+
+  /* Hero Editorial Banner */
+  --hero-bg: #23201c;
+  --hero-bg-end: #342b23;
+  --hero-ink: #faf7f0;
+  --hero-muted: #d6cec1;
+  --hero-cta-bg: #e79673;
+  --hero-cta-ink: #1e1510;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(28, 26, 23, 0.04);
+  --shadow-sm:
+    0 1px 2px rgba(28, 26, 23, 0.04),
+    0 6px 18px -10px rgba(28, 26, 23, 0.09);
+  --shadow-md:
+    0 2px 6px rgba(28, 26, 23, 0.05),
+    0 16px 36px -14px rgba(28, 26, 23, 0.14);
+  --shadow-lg:
+    0 4px 12px rgba(28, 26, 23, 0.08),
+    0 28px 64px -18px rgba(28, 26, 23, 0.24);
+
+  --grain-opacity: 0.024;
+}
+
+/* Flagship OpenDesign Edition: 零号印坊 · Atelier Zero
+   Archival Paper (#EFE7D2) · Bone (#F7F1DE) · Ink (#15140F) · Coral (#ED6F5C) · Mustard (#E9B94A) · Olive (#6E7448) */
+[data-theme='atelier'] {
+  color-scheme: light;
+
+  /* Surfaces (never pure white on archival cotton paper) */
+  --bg-canvas: #efe7d2;
+  --bg-rail: #ece4cf;
+  --bg-surface: #f7f1de;
+  --bg-elevated: #fbf6e8;
+  --bg-subtle: #ddd2b6;
+  --bg-hover: #d3c6a6;
+  --bg-glass: rgba(239, 231, 210, 0.88);
+  --bg-scrim: rgba(21, 20, 15, 0.46);
+
+  /* Archival Ink Hierarchy (never pure black) */
+  --ink-primary: #15140f;
+  --ink-secondary: #2a2620;
+  --ink-muted: #5a5448;
+  --ink-faint: #7a7364;
+  --ink-on-accent: #fbf6e8;
+
+  /* Borders & Archival Hairlines */
+  --border-hairline: rgba(21, 20, 15, 0.12);
+  --border-subtle: rgba(21, 20, 15, 0.2);
+  --border-strong: rgba(21, 20, 15, 0.34);
+
+  /* Atelier Zero Single-Accent Coral (AA-safe text/CTA + vivid signature coral for graphical accents) */
+  --az-coral: #ed6f5c;
+  --az-mustard: #e9b94a;
+  --az-olive: #6e7448;
+
+  --accent: #bf4532;
+  --accent-hover: #a63826;
+  --accent-soft: rgba(237, 111, 92, 0.14);
+  --accent-border: rgba(191, 69, 50, 0.32);
+
+  /* Quiet Olive for alliance & granted status */
+  --sage: #4e5430;
+  --sage-hover: #3d4225;
+  --sage-soft: rgba(110, 116, 72, 0.14);
+  --sage-border: rgba(110, 116, 72, 0.32);
+
+  /* Warm Ochre/Mustard companion (darkened ink for AA readability) */
+  --ochre: #8c6212;
+  --ochre-soft: rgba(233, 185, 74, 0.22);
+  --ochre-border: rgba(186, 136, 30, 0.36);
+
+  --slate: #3b4f5e;
+  --slate-soft: rgba(59, 79, 94, 0.12);
+
+  --danger: #9f3524;
+  --danger-soft: rgba(159, 53, 36, 0.12);
+  --danger-border: rgba(159, 53, 36, 0.32);
+
+  /* Hero Print Cover Plate */
+  --hero-bg: #15140f;
+  --hero-bg-end: #2a251e;
+  --hero-ink: #f7f1de;
+  --hero-muted: #d6cdb7;
+  --hero-cta-bg: #ed6f5c;
+  --hero-cta-ink: #15140f;
+
+  /* Warm Ink-Tinted Elevation */
+  --shadow-xs: 0 1px 2px rgba(21, 20, 15, 0.05);
+  --shadow-sm:
+    0 1px 2px rgba(21, 20, 15, 0.05),
+    0 8px 20px -12px rgba(21, 20, 15, 0.14);
+  --shadow-md:
+    0 2px 6px rgba(21, 20, 15, 0.06),
+    0 18px 38px -14px rgba(21, 20, 15, 0.18);
+  --shadow-lg:
+    0 4px 14px rgba(21, 20, 15, 0.1),
+    0 30px 64px -18px rgba(21, 20, 15, 0.28);
+
+  --grain-opacity: 0.032;
+}
+
+/* Theme 2: 墨纸暗夜 · Carbon Ink Studio */
+[data-theme='ink'] {
+  color-scheme: dark;
+
+  --bg-canvas: #121210;
+  --bg-rail: #171614;
+  --bg-surface: #1c1b18;
+  --bg-elevated: #23221e;
+  --bg-subtle: #272521;
+  --bg-hover: #302d28;
+  --bg-glass: rgba(23, 22, 20, 0.86);
+  --bg-scrim: rgba(6, 6, 5, 0.68);
+
+  --ink-primary: #efece4;
+  --ink-secondary: #b8b2a6;
+  --ink-muted: #8a8377;
+  --ink-faint: #625d54;
+  --ink-on-accent: #18130f;
+
+  --border-hairline: rgba(239, 236, 228, 0.085);
+  --border-subtle: rgba(239, 236, 228, 0.14);
+  --border-strong: rgba(239, 236, 228, 0.24);
+
+  --accent: #e47d57;
+  --accent-hover: #ee916e;
+  --accent-soft: rgba(228, 125, 87, 0.15);
+  --accent-border: rgba(228, 125, 87, 0.36);
+
+  --sage: #6ab093;
+  --sage-hover: #7ec2a6;
+  --sage-soft: rgba(106, 176, 147, 0.14);
+  --sage-border: rgba(106, 176, 147, 0.32);
+
+  --ochre: #e0ad52;
+  --ochre-soft: rgba(224, 173, 82, 0.14);
+  --ochre-border: rgba(224, 173, 82, 0.32);
+
+  --slate: #83a8c9;
+  --slate-soft: rgba(131, 168, 201, 0.14);
+
+  --danger: #e07b63;
+  --danger-soft: rgba(224, 123, 99, 0.15);
+  --danger-border: rgba(224, 123, 99, 0.36);
+
+  --hero-bg: #1e1c19;
+  --hero-bg-end: #2a241e;
+  --hero-ink: #f3efe6;
+  --hero-muted: #b9b1a5;
+  --hero-cta-bg: #e47d57;
+  --hero-cta-ink: #17120e;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm:
+    0 1px 2px rgba(0, 0, 0, 0.32),
+    0 10px 24px -12px rgba(0, 0, 0, 0.56);
+  --shadow-md:
+    0 4px 12px rgba(0, 0, 0, 0.36),
+    0 20px 44px -14px rgba(0, 0, 0, 0.68);
+  --shadow-lg:
+    0 8px 20px rgba(0, 0, 0, 0.45),
+    0 32px 72px -18px rgba(0, 0, 0, 0.8);
+
+  --grain-opacity: 0.03;
+}
+
+/* Theme 3: 青瓷素雅 · Botanical Celadon Porcelain */
+[data-theme='celadon'] {
+  color-scheme: light;
+
+  --bg-canvas: #f2f5f1;
+  --bg-rail: #f7faf6;
+  --bg-surface: #fbfdfb;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #e6ede5;
+  --bg-hover: #dbe5da;
+  --bg-glass: rgba(247, 250, 246, 0.86);
+  --bg-scrim: rgba(18, 30, 24, 0.44);
+
+  --ink-primary: #182620;
+  --ink-secondary: #485a52;
+  --ink-muted: #708279;
+  --ink-faint: #98aaa1;
+  --ink-on-accent: #f8fcf9;
+
+  --border-hairline: rgba(24, 38, 32, 0.09);
+  --border-subtle: rgba(24, 38, 32, 0.145);
+  --border-strong: rgba(24, 38, 32, 0.24);
+
+  --accent: #1e5943;
+  --accent-hover: #154432;
+  --accent-soft: rgba(30, 89, 67, 0.1);
+  --accent-border: rgba(30, 89, 67, 0.28);
+
+  --sage: #2e6b4f;
+  --sage-hover: #21523b;
+  --sage-soft: rgba(46, 107, 79, 0.11);
+  --sage-border: rgba(46, 107, 79, 0.28);
+
+  --ochre: #986b1e;
+  --ochre-soft: rgba(152, 107, 30, 0.11);
+  --ochre-border: rgba(152, 107, 30, 0.26);
+
+  --slate: #2f5b6b;
+  --slate-soft: rgba(47, 91, 107, 0.1);
+
+  --danger: #8f3f2c;
+  --danger-soft: rgba(143, 63, 44, 0.1);
+  --danger-border: rgba(143, 63, 44, 0.28);
+
+  --hero-bg: #173c2e;
+  --hero-bg-end: #24513d;
+  --hero-ink: #f4f9ef;
+  --hero-muted: #cde0d0;
+  --hero-cta-bg: #dcefb9;
+  --hero-cta-ink: #173a29;
+
+  --shadow-xs: 0 1px 2px rgba(24, 38, 32, 0.04);
+  --shadow-sm:
+    0 1px 2px rgba(24, 38, 32, 0.04),
+    0 6px 18px -10px rgba(24, 38, 32, 0.09);
+  --shadow-md:
+    0 2px 6px rgba(24, 38, 32, 0.05),
+    0 16px 36px -14px rgba(24, 38, 32, 0.14);
+  --shadow-lg:
+    0 4px 12px rgba(24, 38, 32, 0.08),
+    0 28px 64px -18px rgba(24, 38, 32, 0.24);
+
+  --grain-opacity: 0.02;
+}
+
+:root {
+  --font-serif:
+    'Noto Serif SC', 'Source Han Serif SC', 'Songti SC',
+    'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei UI', 'Microsoft YaHei',
+    'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans:
+    'Plus Jakarta Sans', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei UI', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  --font-mono:
+    'JetBrains Mono', 'Cascadia Code', 'Consolas', ui-monospace,
+    'SFMono-Regular', Menlo, monospace;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+}
+
+/* Subtle warm archival paper sheen (GPU/CPU zero-cost) */
+body {
+  background-image: radial-gradient(
+    ellipse 90% 50% at 50% 0%,
+    rgba(255, 255, 255, 0.28),
+    transparent 70%
+  );
+}
+[data-theme='atelier'] body {
+  background-image:
+    radial-gradient(
+      ellipse 88% 48% at 50% 0%,
+      rgba(251, 246, 232, 0.56),
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 60% 40% at 95% 100%,
+      rgba(233, 185, 74, 0.08),
+      transparent 70%
+    );
+}
+[data-theme='ink'] body {
+  background-image: radial-gradient(
+    ellipse 90% 50% at 50% 0%,
+    rgba(255, 240, 224, 0.03),
+    transparent 70%
+  );
+}
+
+/* Shared compact theme switcher widget */
+.theme-switcher {
+  display: inline-grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 3px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+}
+
+.theme-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 26px;
+  padding: 2px 8px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--ink-secondary);
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color var(--dur-fast),
+    color var(--dur-fast),
+    box-shadow var(--dur-fast);
+}
+
+.theme-chip:hover {
+  color: var(--ink-primary);
+}
+
+.theme-chip.is-active,
+.theme-chip[aria-pressed='true'] {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  font-weight: 650;
+  box-shadow: var(--shadow-xs);
+}
+
+.theme-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  flex: none;
+}
+
+.theme-dot.atelier {
+  background: linear-gradient(135deg, #efe7d2 50%, #ed6f5c 50%);
+}
+.theme-dot.paper {
+  background: linear-gradient(135deg, #f5f2eb 50%, #c2522d 50%);
+}
+.theme-dot.ink {
+  background: linear-gradient(135deg, #1b1a17 50%, #e47d57 50%);
+}
+.theme-dot.celadon {
+  background: linear-gradient(135deg, #edf3ec 50%, #1e5943 50%);
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@ownwe/core",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@ownwe/schema": "0.4.0",
+    "@ownwe/sdk": "0.4.0",
+    "@ownwe/identity": "0.4.0"
+  }
+}

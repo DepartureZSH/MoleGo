@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="360" viewBox="0 0 620 360">
+<defs><pattern id="bar" width="10" height="10" patternTransform="rotate(36)" patternUnits="userSpaceOnUse"><rect width="5" height="10" fill="#202329"/></pattern>
+<pattern id="spot" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#183cc6"/></pattern></defs>
+<rect width="620" height="360" fill="#f2f1ec"/>
+<g fill="#173fcf"><path d="M80 0H260V180H80Z"/><path d="M260 180h180v180H260Z"/><path d="M440 0h180v180h-180z"/></g>
+<circle cx="170" cy="90" r="76" fill="#ffbb42"/><path fill="#202329" d="M80 90h180v90H80Z"/>
+<path fill="url(#spot)" d="M260 0H440V180H260Z"/>
+<path d="M260 180 440 0v180Z" fill="#202329"/>
+<path d="M440 180V0a180 180 0 0 1 180 180Z" fill="#f2f1ec"/>
+<path d="M440 180V60a120 120 0 0 1 120 120Z" fill="#ed562e"/>
+<path d="M80 360V180H260Z" fill="#ed562e"/><path d="M260 180v180H80Z" fill="url(#bar)"/>
+<g stroke="#f2f1ec" stroke-width="4" fill="none"><circle cx="350" cy="270" r="13"/><circle cx="350" cy="270" r="22"/><circle cx="350" cy="270" r="31"/><circle cx="350" cy="270" r="40"/><circle cx="350" cy="270" r="49"/><circle cx="350" cy="270" r="58"/><circle cx="350" cy="270" r="67"/><circle cx="350" cy="270" r="76"/><circle cx="350" cy="270" r="85"/></g>
+<path fill="#21242a" d="M440 360V180h180Z"/>
+<path stroke="#173fcf" stroke-width="18" d="M528 337l72-72m-67 0h67v67" fill="none"/>
+</svg>

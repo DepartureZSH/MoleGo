@@ -1,0 +1,16 @@
+{
+  "name": "@ownwe/cli",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "ownwe": "./ownwe.mjs",
+    "aigo": "./aigo.mjs"
+  },
+  "dependencies": {
+    "@ownwe/schema": "0.4.0",
+    "@ownwe/sdk": "0.4.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

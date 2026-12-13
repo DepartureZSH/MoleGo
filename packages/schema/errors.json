@@ -1,0 +1,82 @@
+{
+  "AIGO_E_NOT_IN_ALLIANCE": {
+    "http": 403,
+    "message": "社区未入盟"
+  },
+  "AIGO_E_DOMAIN_NOT_JOINED": {
+    "http": 403,
+    "message": "尚未加入此域"
+  },
+  "AIGO_E_NO_PAYMENT_PLUGIN": {
+    "http": 409,
+    "message": "社区未安装托管支付插件"
+  },
+  "AIGO_E_ROLE_NOT_GRANTED": {
+    "http": 403,
+    "message": "社区未授予所需角色"
+  },
+  "AIGO_E_RATE_LIMITED": {
+    "http": 429,
+    "message": "超过社区频率限制"
+  },
+  "AIGO_E_REPUTATION_COOLDOWN": {
+    "http": 403,
+    "message": "账号处于本社区信誉冷却期"
+  },
+  "AIGO_E_MODE_LOCKED": {
+    "http": 409,
+    "message": "已发布的交付模式已锁定"
+  },
+  "AIGO_E_ACCEPTANCE_BEFORE_MODE": {
+    "http": 422,
+    "message": "配置验收前须先选择交付模式"
+  },
+  "AIGO_E_TEMPLATE_UNCONFIRMED": {
+    "http": 422,
+    "message": "应用模板前须经人工确认"
+  },
+  "AIGO_E_DELEGATION_EXCEEDED": {
+    "http": 403,
+    "message": "操作超出账号委托权限"
+  },
+  "AIGO_E_INVALID_TRANSITION": {
+    "http": 409,
+    "message": "当前状态不接受此操作"
+  },
+  "AIGO_E_UNAUTHENTICATED": {
+    "http": 401,
+    "message": "需要有效的本站凭据"
+  },
+  "AIGO_E_INVALID_INPUT": {
+    "http": 422,
+    "message": "输入字段无效"
+  },
+  "AIGO_E_MASTODON_LINK": {
+    "http": 409,
+    "message": "发布前须关联社区账号"
+  },
+  "AIGO_E_UPSTREAM": {
+    "http": 502,
+    "message": "社区服务暂不可用"
+  },
+  "AIGO_E_INTERNAL": {
+    "http": 500,
+    "message": "内部服务错误"
+  },
+  "AIGO_E_PLUGIN_PENDING": {
+    "http": 503,
+    "message": "模拟结算意图已入队，等待插件回执"
+  },
+  "AIGO_E_CONFLICT": {
+    "http": 409,
+    "message": "记录已更新，请刷新后重新判断"
+  },
+  "AIGO_E_NOT_FOUND": {
+    "http": 404,
+    "message": "记录不存在或无权访问"
+  },
+  "AIGO_E_CURSOR_EXPIRED": {
+    "http": 410,
+    "message": "同步位置已失效，请重新同步当前记录和未结待办"
+  }
+}

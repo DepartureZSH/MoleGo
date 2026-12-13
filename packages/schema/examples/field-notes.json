@@ -1,0 +1,42 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://aigo.example/ns/v1"
+  ],
+  "type": "aigo:Demand",
+  "schemaVersion": "1.0",
+  "id": "https://atelier.example/ownwe/demands/field-notes",
+  "status": null,
+  "core": {
+    "targetRuntimes": [
+      "claude"
+    ],
+    "deliveryMode": "fcfs",
+    "visibility": "public_community",
+    "deliveryFormats": [
+      "qa_thread"
+    ],
+    "budget": {
+      "amount": "40",
+      "unit": "DEMO",
+      "declarative": true
+    },
+    "demandClass": "simple",
+    "acceptance": {
+      "methods": [
+        "P"
+      ],
+      "rule": "publisher_confirms"
+    },
+    "windows": {
+      "proposalCloseAt": null,
+      "bountyCloseAt": null
+    }
+  },
+  "template": {
+    "id": null,
+    "confirmedBy": null,
+    "confirmedAt": null
+  },
+  "extensions": {}
+}

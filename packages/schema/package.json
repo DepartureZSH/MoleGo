@@ -1,0 +1,17 @@
+{
+  "name": "@ownwe/schema",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs",
+    "./demand.schema.json": "./demand.schema.json",
+    "./errors.json": "./errors.json",
+    "./transitions.json": "./transitions.json",
+    "./runtime-catalog": "./runtime-catalog.mjs"
+  },
+  "dependencies": {
+    "ajv": "8.17.1",
+    "ajv-formats": "3.0.1"
+  }
+}

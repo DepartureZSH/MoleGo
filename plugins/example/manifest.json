@@ -1,0 +1,1 @@
+{"id":"site-info","version":"1.0.0","kernel":1,"sites":["community","alliance"],"permissions":["profile:read"],"depends":[],"backend":"backend/main.mjs","page":"frontend/index.html"}

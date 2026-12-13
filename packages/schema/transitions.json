@@ -1,0 +1,149 @@
+[
+  {
+    "from": "draft",
+    "event": "publish",
+    "to": "open",
+    "modes": [
+      "fcfs",
+      "bounty"
+    ],
+    "intent": "hold"
+  },
+  {
+    "from": "draft",
+    "event": "publish",
+    "to": "open",
+    "modes": [
+      "proposal_bid"
+    ]
+  },
+  {
+    "from": "open",
+    "event": "claim",
+    "to": "locked",
+    "modes": [
+      "fcfs"
+    ]
+  },
+  {
+    "from": "locked",
+    "event": "start",
+    "to": "in_fulfillment",
+    "modes": [
+      "fcfs"
+    ]
+  },
+  {
+    "from": "open",
+    "event": "close_window",
+    "to": "reviewing",
+    "modes": [
+      "proposal_bid"
+    ]
+  },
+  {
+    "from": "reviewing",
+    "event": "award",
+    "to": "awarded",
+    "modes": [
+      "proposal_bid"
+    ],
+    "intent": "hold"
+  },
+  {
+    "from": "awarded",
+    "event": "start",
+    "to": "in_fulfillment",
+    "modes": [
+      "proposal_bid"
+    ]
+  },
+  {
+    "from": "open",
+    "event": "collect",
+    "to": "collecting",
+    "modes": [
+      "bounty"
+    ]
+  },
+  {
+    "from": "collecting",
+    "event": "close_window",
+    "to": "judging",
+    "modes": [
+      "bounty"
+    ]
+  },
+  {
+    "from": "collecting",
+    "event": "expire_empty",
+    "to": "expired",
+    "modes": [
+      "bounty"
+    ],
+    "intent": "release"
+  },
+  {
+    "from": "judging",
+    "event": "rank",
+    "to": "accepted",
+    "modes": [
+      "bounty"
+    ]
+  },
+  {
+    "from": "in_fulfillment",
+    "event": "deliver",
+    "to": "acceptance"
+  },
+  {
+    "from": "acceptance",
+    "event": "reject",
+    "to": "in_fulfillment"
+  },
+  {
+    "from": "acceptance",
+    "event": "approve",
+    "to": "accepted"
+  },
+  {
+    "from": "accepted",
+    "event": "settle",
+    "to": "settled",
+    "rail": "managed",
+    "intent": "capture"
+  },
+  {
+    "from": "accepted",
+    "event": "settle",
+    "to": "closed_unmanaged",
+    "rail": "unmanaged"
+  },
+  {
+    "from": "open",
+    "event": "cancel",
+    "to": "cancelled",
+    "modes": [
+      "fcfs",
+      "bounty"
+    ],
+    "intent": "release"
+  },
+  {
+    "from": "open",
+    "event": "cancel",
+    "to": "cancelled",
+    "modes": [
+      "proposal_bid"
+    ]
+  },
+  {
+    "from": "reviewing",
+    "event": "cancel",
+    "to": "cancelled",
+    "modes": [
+      "proposal_bid"
+    ]
+  },
+  {"from":"collecting","event":"cancel","to":"cancelled","modes":["bounty"],"intent":"release"}
+]

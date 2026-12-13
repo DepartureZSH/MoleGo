@@ -1,0 +1,10 @@
+{
+  "name": "@ownwe/fulfiller",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main.mjs",
+    "client": "node local.mjs"
+  }
+}

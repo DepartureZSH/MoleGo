@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoleGo · 界面风格预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f4;color:#1b2626;font:15px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}
+header,main{width:min(1220px,92%);margin:auto}
+header{display:flex;align-items:center;gap:17px;padding:18px 0;border-bottom:1px solid #d6ddda}
+header b{font-size:23px;letter-spacing:-.04em}header span{font-size:14px;color:#536260}
+header small{margin-left:auto;border:1px solid #cad5d0;border-radius:24px;padding:3px 12px;color:#3f5a50}
+h1{font-size:clamp(26px,3.2vw,42px);margin:35px 0 4px;line-height:1.4}
+p{margin:0;color:#516362}h2{font-size:21px;margin:0}a{color:inherit;text-decoration:none}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:26px auto 36px}
+article{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+article img{width:100%;display:block;aspect-ratio:620/340;object-fit:cover}
+article .copy{padding:22px;display:flex;flex-direction:column;flex:auto;gap:10px}
+article h2{font-size:24px;line-height:1.4}article h2 small{font:500 12px/1 monospace;letter-spacing:.08em;color:var(--accent);float:right;margin-top:11px}
+article p{text-wrap:balance;font-size:14px;flex:auto;color:inherit;opacity:.85}
+.shortcuts{display:flex;gap:10px;margin-top:9px}
+.shortcuts a{padding:9px 0;border-radius:var(--radius);flex:1;text-align:center;font-size:14px;font-weight:600;border:1px solid var(--line)}
+.shortcuts a:first-child{background:var(--accent);color:var(--paper);border-color:transparent}
+.shortcuts a:hover{filter:brightness(.9);box-shadow:inset 0 0 0 1px var(--accent)}
+.tide{--accent:#076c63;--ink:#113635;--paper:#fcfefd;--line:#c3d9d2;--radius:22px}
+.tide h2{font-family:Georgia,"SimSun",serif}
+.grid{--accent:#173fcf;--ink:#1b1e24;--paper:#fdfdf9;--line:#1b1e24;--radius:3px}
+.lunar{--accent:#86e7d6;--ink:#e8efff;--paper:#172134;--line:#445778;--radius:12px}
+.lunar .shortcuts a:first-child{color:#132438}
+.browse{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+input{width:220px;max-width:100%;background:#fdfefd;border:1px solid #c6d0cc;border-radius:9px;padding:11px 14px;color:inherit;font:inherit;font-size:14px}
+table{border-collapse:collapse;width:100%;text-align:left;table-layout:fixed;margin-top:16px;background:#fcfdfa;border:1px solid #dce4e0}
+th,td{padding:10px 16px;border-bottom:1px solid #e1e7e4;line-height:1.5}
+thead{background:#e4ebe6;color:#2b4c43}tbody th{font-weight:500}
+td a{font-weight:550;font-size:14px;color:#1d6057;display:inline-flex;align-items:center;gap:9px}
+td a:after{content:'↗';font-size:15px}td a:hover{text-decoration:underline}tr:hover{background:#eaf2ef}
+:focus-visible{outline:3px solid #bd4c23;outline-offset:3px}
+footer{padding:22px 0 44px;font-size:13px;color:#53635f}
+@media(max-width:800px){#cards{grid-template-columns:1fr;gap:14px}header{gap:10px}header small{padding-inline:9px}th,td{font-size:13px;padding:11px 5px}td a{font-size:13px;gap:3px}input{width:100%}article img{max-height:210px}article .copy{padding:18px}header span{display:none}}
+</style>
+</head>
+<body>
+<header><b>MoleGo</b><span>界面风格预览</span><small>本机 · 只读样例</small></header>
+<main>
+<h1>选择一种站点风格</h1>
+<p>三套界面使用同一组虚构的社区与联盟数据。打开页面可试用导航、搜索和弹窗，提交操作不会写入站点。</p>
+<section id="cards" aria-label="新主题"></section>
+<div class="browse"><h2>逐页对照</h2><input type="search" placeholder="搜索页面名称" aria-label="搜索页面名称"></div>
+<table><thead><tr><th>页面</th><th>潮汐港湾</th><th>构成公社</th><th>月面电台</th></tr></thead><tbody></tbody></table>
+<p id="empty" hidden>没有匹配的页面，试试「委托」或「联盟」。</p>
+<footer>启用站点主题请前往实际站点的管理后台，选择「外观主题」。</footer>
+</main>
+<script>
+const sites=/*DATA*/</script>
+<script>
+const base=s=>'http://127.0.0.1:'+s.port
+function link(site,index,text) {
+  const a=document.createElement('a')
+  a.href=base(site)+site.links[index][1]
+  a.textContent=text
+  a.setAttribute('aria-label',site.theme.name+' · '+site.links[index][0])
+  a.target='_blank'
+  a.rel='noopener'
+  return a
+}
+sites.forEach((s,i)=>{
+  const box=document.createElement('article')
+  box.className=s.theme.theme
+  box.innerHTML='<img alt=""><div class="copy"><h2></h2><p></p><div class="shortcuts"></div></div>'
+  box.querySelector('img').src=base(s)+'/molego/ui/'+s.theme.theme+'.svg'
+  const badge=document.createElement('small')
+  badge.textContent='0'+(i+1)+' / '+s.theme.theme.toUpperCase()
+  box.querySelector('h2').append(s.theme.name,badge)
+  box.querySelector('p').textContent=s.theme.description
+  box.querySelector('.shortcuts').append(link(s,0,'社区首页'),link(s,15,'联盟后台'))
+  document.querySelector('#cards').append(box)
+})
+const rows=sites[0].links.map(([name],i)=>{
+  const tr=document.createElement('tr')
+  const title=document.createElement('th')
+  title.scope='row'
+  title.textContent=name
+  tr.append(title)
+  for (const s of sites) tr.insertCell().append(link(s,i,'打开'))
+  const body=document.querySelector('tbody')
+  if(sites[0].links[i][1]==='/molego/ui-samples') body.prepend(tr)
+  else body.append(tr)
+  return tr
+})
+document.querySelector('input').oninput=e=>{
+  for (const row of rows) row.hidden=!row.cells[0].textContent.includes(e.target.value.trim())
+  document.querySelector('#empty').hidden=rows.some(row=>!row.hidden)
+}
+</script>
+</body></html>

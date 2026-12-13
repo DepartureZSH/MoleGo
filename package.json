@@ -1,0 +1,30 @@
+{
+  "name": "molego",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*",
+    "plugins/*"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "cli": "node apps/cli/ownwe.mjs",
+    "client:publisher": "node apps/publisher/local.mjs",
+    "client:fulfiller": "node apps/fulfiller/local.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "preview:themes": "node scripts/preview-themes.mjs",
+    "package:kernels": "python3 scripts/operations/package-kernels.py"
+  },
+  "dependencies": {
+    "parse5": "8.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DepartureZSH/MoleGo.git"
+  }
+}
